@@ -10,13 +10,13 @@ export const SITE: {
   contactInstagram: string;
   sourceCodeUrl: string;
 } = {
-  operatorName: "khalifanocode",
+  operatorName: "Mohammad Fraihat",
   contactEmail: "",
   // Username without "@". Shown only while contactEmail is empty.
-  contactInstagram: "khalifanocode",
+  contactInstagram: "m_fraihat",
   // AGPL-3.0: if you change the code and offer it to others as a service, link
   // to your version of the source here.
-  sourceCodeUrl: "https://github.com/KAShow/inauto-open",
+  sourceCodeUrl: "https://github.com/mohammadfraihat/inauto-open",
 };
 
 export const CONTACT: { label: string; href: string } | null = SITE.contactEmail
